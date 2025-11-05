@@ -30,6 +30,7 @@
 
 	<script>
 		$(function () {
+			$("#nov25post").load("blogposts/2025/november25.html");
 			$("#nov24post").load("blogposts/2024/november24.html");
 			$("#dec23post").load("blogposts/2023/December23.html");
 			$("#june23post").load("blogposts/2023/juni2023.html");
@@ -81,6 +82,8 @@
 					<li>
 						<a class="icon fa-archive"><span>Tidigare Inlägg</span></a>
 						<ul>
+							<li>2025</li>
+							<li><a href="index.html#nov25post">November</a></li>
 							<li>2024</li>
 							<li><a href="index.html#nov24post">November</a></li>
 							<li>2023</li>
@@ -124,7 +127,7 @@
 							<li><a href="index.html#sep18post">Augusti</a></li>
 						</ul>
 					</li>
-					<li><a class="icon fa-edit" href="#nov24post"><span>Senaste Inlägg</span></a></li>
+					<li><a class="icon fa-edit" href="#nov25post"><span>Senaste Inlägg</span></a></li>
 					<li><a class="icon fa-user" href="about.html"><span>Om</span></a></li>
 				</ul>
 			</nav>
@@ -154,6 +157,20 @@
 				<h2>Senaste Inläggen</h2>
 			</div>
 			<div class="row aln-center">
+				<!-- 2 -->
+				<div class="col-4 col-6-medium col-12-small">
+					<section>
+						<a href="#nov25" class="image featured"><img src="images/nov25/top_image_nov_25.png" alt="" style="height: 300px; max-height:300px; max-width:300px"/></a>
+						<header>
+							<h3>November</h3>
+						</header>
+						<p>
+							Blogginlägg November 2025
+						</p>
+						<br>
+						<a href="#nov25" class="button icon fa-file" style="margin-bottom: 0%">Till Inlägget</a>
+					</section>
+				</div>
 				<!-- 3 -->
 				<div class="col-4 col-6-medium col-12-small">
 					<section>
@@ -182,20 +199,6 @@
 						<a href="#dec23" class="button icon fa-file" style="margin-bottom: 0%">Till Inlägget</a>
 					</section>
 				</div>	
-				<!-- 2 -->
-				<div class="col-4 col-6-medium col-12-small">
-					<section>
-						<a href="#june23" class="image featured"><img src="images/juni23/june_top.jpg" alt="" style="height: 300px; max-height:300px; max-width:300px"/></a>
-						<header>
-							<h3>Juni</h3>
-						</header>
-						<p>
-							Blogginlägg Juni 2023
-						</p>
-						<br>
-						<a href="#june23" class="button icon fa-file" style="margin-bottom: 0%">Till Inlägget</a>
-					</section>
-				</div>
 		</div>
 	</section>
 
@@ -208,6 +211,7 @@
 			<!-- Content -->
 			<div id="content" class="col-md-8">
 				<!-- Next Post goes here -->
+				 <article id="nov25post"></article>
 				<article id="nov24post"></article>
 				<article id="dec23post"></article>
 				<article id="june23post"></article>
